@@ -1,0 +1,6 @@
+{
+  "name": "Sun Beauty",
+  "description": "متجر Sun Beauty لمنتجات العناية المتكاملة: سويت، كريمات شعر، شامبو، شاور جل، صبغة تشقير، صنفرة، وكعب غزال مع طلب واتساب وسلة متكاملة ولوحة تحكم",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
